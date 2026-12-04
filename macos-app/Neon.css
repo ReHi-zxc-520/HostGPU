@@ -1,0 +1,177 @@
+/* HostGPU: restrained dark monitoring theme; neon key preserves saved preferences. */
+html[data-hostgpu-theme="neon"] {
+  color-scheme: dark;
+  --background: #101117;
+  --foreground: #ececf2;
+  --card: #191a23;
+  --card-foreground: #ececf2;
+  --popover: #20212c;
+  --popover-foreground: #ececf2;
+  --primary: #76d8bd;
+  --primary-foreground: #102620;
+  --secondary: #282a36;
+  --secondary-foreground: #e0e1ea;
+  --muted: #242530;
+  --muted-foreground: #aaadbf;
+  --accent: #2b2d3a;
+  --accent-foreground: #eff0f6;
+  --destructive: #e57d8c;
+  --destructive-foreground: #250e14;
+  --border: #343642;
+  --input: #454857;
+  --ring: #76d8bd;
+  --table-header: #20212c;
+  --chart-1: #67cbb0;
+  --chart-2: #79afd5;
+  --chart-3: #ad9ad8;
+  --chart-4: #d5b77e;
+  --chart-5: #cd94a8;
+  --chart-saturation: 55%;
+  --chart-lightness: 65%;
+  --radius: 0.6rem;
+  background: #101117;
+}
+
+html[data-hostgpu-theme="neon"] body {
+  min-height: 100vh;
+  background: #101117;
+}
+
+html[data-hostgpu-theme="neon"] .bg-card {
+  background: #191a23;
+  border-color: #343642;
+  border-radius: 10px;
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.12);
+}
+html[data-hostgpu-theme="neon"] .bg-card.my-4 {
+  min-height: 56px;
+  height: auto;
+  background: #171820;
+  border-color: #30313e;
+  box-shadow: none;
+}
+html[data-hostgpu-theme="neon"] .bg-card > .grid.grid-cols-1 > .cursor-pointer {
+  background: #1d1e28;
+  border-color: #3b3d4b;
+  box-shadow: none;
+}
+html[data-hostgpu-theme="neon"] .bg-card > .grid.grid-cols-1 > .cursor-pointer:hover {
+  border-color: #535666;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+html[data-hostgpu-theme="neon"] .bg-card > .grid.grid-cols-1 > .cursor-pointer h3,
+html[data-hostgpu-theme="neon"] .bg-card > .grid.grid-cols-1 > .cursor-pointer h3 span { color: #e5e7ef; }
+html[data-hostgpu-theme="neon"] .bg-card > .grid.grid-cols-1 > .opacity-50 { opacity: 0.8; }
+html[data-hostgpu-theme="neon"] .bg-card > .grid.grid-cols-1 > .cursor-pointer .text-sm {
+  font-size: 12px;
+}
+
+html[data-hostgpu-theme="neon"] a[aria-label="Home"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  white-space: nowrap;
+}
+html[data-hostgpu-theme="neon"] a[aria-label="Home"] svg { display: none; }
+html[data-hostgpu-theme="neon"] a[aria-label="Home"]::before {
+  content: "▥";
+  display: inline-grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  border-radius: 8px;
+  background: linear-gradient(145deg, #9986ee, #7562c2);
+  color: white;
+  font-size: 19px;
+}
+html[data-hostgpu-theme="neon"] a[aria-label="Home"]::after {
+  content: "HostGPU";
+  color: #ececf2;
+  font-size: 14px;
+  letter-spacing: 0.015em;
+  font-weight: 650;
+}
+html[data-hostgpu-theme="neon"] h1,
+html[data-hostgpu-theme="neon"] h2,
+html[data-hostgpu-theme="neon"] h3 { color: #ececf2; }
+html[data-hostgpu-theme="neon"] .text-card-title {
+  font-size: 20px;
+  letter-spacing: -0.015em;
+}
+
+html[data-hostgpu-theme="neon"] table {
+  font-variant-numeric: tabular-nums;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+html[data-hostgpu-theme="neon"] thead { background: #20212c; }
+html[data-hostgpu-theme="neon"] thead th {
+  color: #b6b9ca;
+  border-bottom-color: #343642;
+  font-size: 12px;
+}
+html[data-hostgpu-theme="neon"] tbody tr { transition: background-color 140ms ease; }
+html[data-hostgpu-theme="neon"] tbody tr:hover { background: #242731; }
+html[data-hostgpu-theme="neon"] td { border-bottom-color: #30323e; }
+
+html[data-hostgpu-theme="neon"] input,
+html[data-hostgpu-theme="neon"] textarea,
+html[data-hostgpu-theme="neon"] select {
+  background-color: #14151d;
+  border-color: #454857;
+  color: #ececf2;
+}
+html[data-hostgpu-theme="neon"] input::placeholder,
+html[data-hostgpu-theme="neon"] textarea::placeholder { color: #9398ad; }
+html[data-hostgpu-theme="neon"] button,
+html[data-hostgpu-theme="neon"] a[role="button"] {
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+html[data-hostgpu-theme="neon"] button:hover:not(:disabled) { border-color: #5c6072; }
+html[data-hostgpu-theme="neon"] .bg-primary {
+  background: #76d8bd;
+  color: #102620;
+  box-shadow: none;
+}
+html[data-hostgpu-theme="neon"] .bg-card.my-4 button:has(svg.lucide-plus) {
+  background: #1b2d29;
+  border-color: #3e655b;
+  color: #a5e7d5;
+}
+html[data-hostgpu-theme="neon"] :focus-visible {
+  outline: 2px solid #76d8bd;
+  outline-offset: 3px;
+}
+
+html[data-hostgpu-theme="neon"] [role="dialog"],
+html[data-hostgpu-theme="neon"] [role="menu"],
+html[data-hostgpu-theme="neon"] [role="listbox"],
+html[data-hostgpu-theme="neon"] [data-radix-popper-content-wrapper] > div {
+  background: #20212c;
+  border-color: #454756;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.38);
+}
+html[data-hostgpu-theme="neon"] .recharts-cartesian-grid line {
+  stroke: #3a3d4d;
+  stroke-opacity: 0.6;
+}
+html[data-hostgpu-theme="neon"] .recharts-cartesian-axis-tick text { fill: #aaadbf; }
+html[data-hostgpu-theme="neon"] ::selection { background: #405b59; color: white; }
+
+@media (min-width: 900px) {
+  html[data-hostgpu-theme="neon"] .bg-card > .grid.grid-cols-1 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  html[data-hostgpu-theme="neon"] .bg-card > .grid.grid-cols-1 > .cursor-pointer .grid[style] {
+    grid-template-columns: 18px minmax(48px, max-content) minmax(0, 1fr) 18px minmax(48px, max-content) minmax(0, 1fr) !important;
+    gap: 10px 8px;
+    align-items: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-hostgpu-theme="neon"] *,
+  html[data-hostgpu-theme="neon"] *::before,
+  html[data-hostgpu-theme="neon"] *::after {
+    transition: none !important;
+  }
+}
